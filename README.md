@@ -1,27 +1,29 @@
 # Jujutsu Kaisen Sukuna Animated Landing Page
 
-An anime-themed animated landing page featuring Sukuna with custom typography (`Keshiki`, `Poppins`, `SD-Asian`) and video backgrounds.
+An anime-themed animated landing page featuring **Sukuna**, built with custom display typography (`Keshiki`, `SD-Asian`, `Poppins`) and looping MP4 background video (`BG BY CWS.mp4`).
 
-**Tech Stack:** HTML5, CSS3, Custom Fonts, MP4 Video
+---
 
-## How to Run
+## Preview
 
-Open `index.html` in any modern web browser.
+![Sukuna Landing Page Preview](docs/screenshots/preview.png)
 
-## Project Files
+---
 
-- `BG BY CWS.mp4`
-- `Jujutsu kaisen sukuna Animated Landing Page.mp4`
-- `index.html`
-- `styles.css`
-- `font-family/Keshiki/Keshiki-RpYoA.otf`
-- `font-family/Keshiki/Sdasian-WyDon.ttf`
-- `font-family/Keshiki/info.txt`
-- `font-family/Poppins/OFL.txt`
-- `font-family/Poppins/Poppins-Bold.ttf`
-- `font-family/Poppins/Poppins-Light.ttf`
-- `font-family/Poppins/Poppins-Medium.ttf`
-- `font-family/Poppins/Poppins-Regular.ttf`
-- `font-family/Poppins/Poppins-SemiBold.ttf`
-- `font-family/SD-Asian/Sdasian-WyDon.ttf`
-- `font-family/SD-Asian/info.txt`
+## Tech Stack
+
+- HTML5 ([`index.html`](index.html))
+- CSS3 ([`styles.css`](styles.css))
+- Local Custom Fonts ([`font-family/Keshiki/`](font-family/Keshiki/), [`font-family/Poppins/`](font-family/Poppins/), [`font-family/SD-Asian/`](font-family/SD-Asian/))
+- MP4 Video Background ([`BG BY CWS.mp4`](BG%20BY%20CWS.mp4))
+
+---
+
+## Setup & Usage
+
+```bash
+git clone https://github.com/Royson-salis-18/jujutsu-kaisen-sukuna-landing-page.git
+cd jujutsu-kaisen-sukuna-landing-page
+python3 -m http.server 8080
+# Open http://localhost:8080/
+```
