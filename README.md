@@ -2,6 +2,13 @@
 
 An anime-themed animated landing page featuring **Sukuna**, built with custom display typography (`Keshiki`, `SD-Asian`, `Poppins`) and looping MP4 background video (`BG BY CWS.mp4`).
 
+
+## Real-World Application & Why It Exists
+
+Fan communities, creative portfolios, and event promos use motion-driven hero pages to capture atmosphere immediately on load.
+
+- **Problem solved**: Combines looping video backgrounds with custom display typography to create an immersive character showcase.
+
 ---
 
 ## Preview
